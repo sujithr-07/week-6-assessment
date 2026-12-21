@@ -1,5 +1,7 @@
+pymupdf
+python-docx
+tiktoken
+langchain-text-splitters
+chromadb
 sentence-transformers
-google-genai
-python-dotenv
 numpy
-scikit-learn
