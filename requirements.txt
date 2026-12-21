@@ -1,7 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+httpx
+pytest
+qdrant-client
+sentence-transformers
+numpy
 pymupdf
 python-docx
 tiktoken
 langchain-text-splitters
-chromadb
-sentence-transformers
-numpy
